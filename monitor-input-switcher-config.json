@@ -1,0 +1,36 @@
+{
+  "Hotkeys": [
+    {
+      "Id": 1,
+      "Hotkey": "Ctrl+Alt+1",
+      "MonitorSearch": "HP OMEN",
+      "MonitorIndex": 2,
+      "InputSource": "HDMI1",
+      "Description": "Secondary HP OMEN → HDMI1"
+    },
+    {
+      "Id": 2,
+      "Hotkey": "Ctrl+Alt+2",
+      "MonitorSearch": "HP OMEN",
+      "MonitorIndex": 2,
+      "InputSource": "HDMI2",
+      "Description": "Secondary HP OMEN → HDMI2"
+    },
+    {
+      "Id": 3,
+      "Hotkey": "Ctrl+Alt+3",
+      "MonitorSearch": "HP OMEN",
+      "MonitorIndex": 2,
+      "InputSource": "DP1",
+      "Description": "Secondary HP OMEN → DP1"
+    },
+    {
+      "Id": 4,
+      "Hotkey": "Ctrl+Alt+4",
+      "MonitorSearch": "HP OMEN",
+      "MonitorIndex": 2,
+      "InputSource": "DP2",
+      "Description": "Secondary HP OMEN → DP2"
+    }
+  ]
+}
